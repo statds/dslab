@@ -3,7 +3,7 @@ title: Master List of Data Science Clubs
 title-home: True
 ---
 
-If you would like your club to be listed, please fill the [form](https://docs.google.com/forms/d/e/1FAIpQLScNtQ4SxBBxmHo_lZBz0gb9EW7Z1Esk2tvEdLanIMrXaP36zw/viewform).
+If you would like your club to be listed, please fill out the [form](https://docs.google.com/forms/d/e/1FAIpQLScNtQ4SxBBxmHo_lZBz0gb9EW7Z1Esk2tvEdLanIMrXaP36zw/viewform).
 
 + American University : [ American Statistical Association student chapter @ AU ]( https://american.campuslabs.com/engage/organization/asa ) | [LinkedIn]( https://www.linkedin.com/company/american-statistical-association-american-university-student-chapter/?viewAsMember=true )  | [Instagram]( https://www.instagram.com/powerofdata_asa/ )
 + Bentley University : [ MS Business Analytics (MSBA) ]( https://www.bentley.edu/academics/graduate-programs/masters-business-analytics )   
